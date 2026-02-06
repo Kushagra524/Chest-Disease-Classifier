@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+testing images/
+virtual_documents/
+anaconda_projects/
+archive/
+*.pyc
